@@ -4,51 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "b16153acdb417ca5",
+        "id": "bac1c5e8d1c97cda",
         "type": "tabs",
         "children": [
           {
-            "id": "40eafb20e78e7066",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "photos/20140515_202358-edited.jpg"
-              },
-              "icon": "lucide-image",
-              "title": "20140515_202358-edited"
-            }
-          },
-          {
-            "id": "f3307f8eb2f3de0a",
+            "id": "9d93adb83825dc74",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "retrospectives/2026/10.md",
+                "file": "permanent-notes/effect-ts.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "10"
-            }
-          },
-          {
-            "id": "1c76160362fa5526",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "retrospectives/2026/11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "11"
+              "title": "effect-ts"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -117,7 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 342.71875
+    "width": 461.08984375
   },
   "right": {
     "id": "7d79c914da9cc99e",
@@ -191,9 +164,19 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "1c76160362fa5526",
+  "active": "9d93adb83825dc74",
   "lastOpenFiles": [
+    "permanent-notes/effect-ts.md",
+    "retrospectives/2026/08.md",
+    "retrospectives/2024/09.md",
     "fleeting-notes/2026-12-06.md",
+    "garmin/2026-11-29.md",
+    "garmin/2026-11-30.md",
+    "garmin/2026-12-01.md",
+    "garmin/2026-12-02.md",
+    "retrospectives/2026/11.md",
+    "garmin/2026-12-03.md",
+    "garmin/2026-12-04.md",
     "garmin/2026-12-05.md",
     "fleeting-notes/2026-11-25.md",
     "fleeting-notes/2026-11-26.md",
@@ -203,26 +186,16 @@
     "fleeting-notes/2026-11-16.md",
     "fleeting-notes/2020-09-10.md",
     "retrospectives/2026/10.md",
-    "retrospectives/2026/11.md",
     "garmin/2026-11-21.md",
     "garmin/2026-11-22.md",
     "garmin/2026-11-24.md",
     "garmin/2026-11-25.md",
     "garmin/2026-11-26.md",
     "garmin/2026-11-27.md",
-    "garmin/2026-11-23.md",
-    "garmin/2026-11-15.md",
-    "fleeting-notes/2026-11-11.md",
-    "fleeting-notes/2026-11-10.md",
     "attachments/sunlit-street-shadows.jpg",
     "attachments/shiba.jpeg",
     "attachments/shiba-inu-1.jpg",
     "attachments/arthur-mouse-ears.jpg",
-    "garmin/2026-11-11.md",
-    "garmin/2026-10-31.md",
-    "retrospectives/2026/09.md",
-    "photos/Untitled.md",
-    "fleeting-notes/2026-11-01.md",
     "photos/20140515_202358-edited.jpg",
     "photos/20140410_183236-edited.jpg",
     "photos/20260705_075631.jpg",

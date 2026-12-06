@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "#cloudflare",
+  "search": "",
   "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -18,5 +18,5 @@
   "linkStrength": 1,
   "linkDistance": 60,
   "scale": 1.9568761425364785,
-  "close": false
+  "close": true
 }
