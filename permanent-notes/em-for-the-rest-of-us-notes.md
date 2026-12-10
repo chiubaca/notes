@@ -2,7 +2,7 @@
 title: EM for the rest of us notes
 publish_date: 2026-12-10
 last_updated: 2026-12-10
-description: Notes from Engineering Management for the Rest of Us by Sarah Drasner, starting with trust, generative cultures, and recommended reading
+description: Notes from Engineering Management for the Rest of Us by Sarah Drasner
 status: draft
 tags:
   - engineering-management
@@ -10,43 +10,39 @@ tags:
   - leadership
 ---
 
-Notes from [_Engineering Management for the Rest of Us_](https://www.engmanagement.dev/) by Sarah Drasner.
+[_Engineering Management for the Rest of Us_](https://www.engmanagement.dev/) by Sarah Drasner
 
-## p.18 — Trust
+## Trust and Vulnerability
 
-> Trust isn't just a fuzzy, feel-good word. In a working environment, trust improves the strength of the systems we build.
+### p.18
 
-A team that trusts its manager / each other:
+because of trust. We had his back, we didn't want him to have to manage on his own. He trusted he could call me with the problem and I would help. He knew that he wouldn't be made to feel shame, that we would take this as a collective opportunity to improve our system. They also trusted that I would give them compensation for their work and time to recover.
 
-- will call for help early, without shame — a problem becomes a collective opportunity to improve the system
-- trusts that time spent recovering will be compensated / protected, not punished
+Trust isn't just a fuzzy, feel-good word. In a working environment, trust improves the strength of the systems we build.
 
-### _Accelerate_ — mentioned in the book
+> The book Accelerate by Nicole Forsgren, Jez Humble, and Gene Kim addresses this in depth, surveying culture on teams and studying the correlation between high-performing teams and low-performing ones. Surprising no one, the teams with the most generative cultures (mission-driven, trusting) were also those with the least outages and highest performance. (I highly recommend this fascinating book.)
 
-> The book _Accelerate_ by Nicole Forsgren, Jez Humble, and Gene Kim addresses this in depth, surveying culture on teams and studying the correlation between high-performing teams and low-performing ones. Surprising no one, the teams with the most generative cultures (mission-driven, trusting) were also those with the least outages and highest performance. (I highly recommend this fascinating book.)
+Mentioned: [_Accelerate_](https://www.simonandschuster.com/books/Accelerate/Nicole-Forsgren-PhD/9781942788331)
 
-- **Book:** [_Accelerate: The Science of Lean Software and DevOps_](https://www.simonandschuster.com/books/Accelerate/Nicole-Forsgren-PhD/9781942788331) — Nicole Forsgren, Jez Humble & Gene Kim (IT Revolution / Simon & Schuster, ISBN 9781942788331)
-- eBook ISBN: 9781942788355
+Trust is crucial. Cultivating an environment of trust should be paramount for a manager. Why? Because trust is the basis for a few things:
 
-### Why trust is paramount for a manager
+- Hearing each other out: Conflict is not always bad. Sometimes you need to have healthy debates to come up with the best plan and outcome. You can only do this when there's trust in the group and between team members.
+- Finding the human in the mistakes: We are at our jobs for a large percentage of our waking hours. There's zero chance that you'll make no mistakes with all that time and effort. If a group trusts one another, it recovers from a mistake, acknowledges it, learns, and moves on. People don't belittle or weaponize mistakes. People can show humility about the mistake and learn from it rather than become defensive or pass the blame. Trust helps with all of this.
+- Creativity: Lack of trust is stifling. It's impossible to be innovative when you feel like every movement is judged. Trust and happiness actually support and develop creativity. It's good for business. More on this in a moment.
 
-Trust is the basis for:
-
-- **Hearing each other out** — Conflict is not always bad. Healthy debate gets the best plan and outcome, but you can only do that with trust in the group and between team members.
-- **Finding the human in the mistakes** — You'll make mistakes; there's zero chance you won't at a job you spend that much of your waking life at. A trusting group recovers, acknowledges it, learns, and moves on. People don't belittle or weaponize mistakes, show humility instead of defensiveness or blame-passing.
-- **Creativity** — Lack of trust is stifling. It's impossible to be innovative when you feel every movement is judged. Trust and happiness support and develop creativity — good for business, not just feel-good.
+### p.19
 
 Making our jobs more enjoyable — where we can be ourselves, make jokes, and be with a trusted group — can help us feel included. It's hard to stay at a job without that trust; and likewise, you can retain employees by providing it.
 
-> So how do we cultivate trust?
+So how do we cultivate trust?
 
-## p.19 — Modeling vulnerability
+#### MODELING VULNERABILITY
 
-> I have a theory that the Spiderman movies keep getting better ratings while the Batman movies are getting worse because of modeling vulnerability. Marvel doesn't cover up Spiderman's weaknesses. They lean into them as part of telling the story. Spiderman is deeply relatable because his character isn't perfect. Batman, on the other hand, seems less and less like a human we could understand or be.
+I have a theory that the Spiderman movies keep getting better ratings while the Batman movies are getting worse because of modeling vulnerability. Marvel doesn't cover up Spiderman's weaknesses. They lean into them as part of telling the story. Spiderman is deeply relatable because his character isn't perfect. Batman, on the other hand, seems less and less like a human we could understand or be. In my hypothesis, this is why they have to make the movies so dark; it's the only way to suggest there's something compelling to understand beneath the surface. In reality, the darkness just makes me squint a lot.
 
-It's hard to model vulnerability because we think it makes us weak. In truth, it takes a ton of courage and can embolden courage in others too.
+It's hard to model vulnerability, because we think it makes us weak. In truth, it takes a ton of courage and can embolden courage in others too.
 
-> You may notice that I say this again and again: **you as a leader have to go first.** You have to show you can be trusted, and you have to be trusting. This means being okay with being vulnerable with your team. It means explaining to them how and why you care about their well-being, in words and in actions.
+> You may notice that I say this again and again: you as a leader have to go first. You have to show you can be trusted, and you have to be trusting. This means being okay with being vulnerable with your team. It means explaining to them how and why you care about their well-being, in words and in actions.
 
 Some folks think that management looks like a steel fortress of preparedness and authority. I'm not so sure about that.
 
