@@ -210,10 +210,6 @@ Not everything needs its own section. These are the tools I built because I need
 
 A few of the little ones, up close:
 
-![The One-Income Planner running on demo figures](attachments/one-income-planner.png)
-
-![ChatGPT Usage in the macOS menu bar](attachments/chatgpt-usage.png)
-
 ![The Amber Journal prototype styling this very post](attachments/amber-journal.png)
 
 The garden reconstruction and a still from the renovation montage:
