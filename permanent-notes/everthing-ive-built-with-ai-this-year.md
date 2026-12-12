@@ -104,6 +104,8 @@ Roshi is a voice-and-text personal assistant running entirely on Cloudflare. Eve
 
 It isn't trying to be a product. It's my assistant. But building it taught me more about agent state, tool boundaries and testing than anything else I've made this year.
 
+![Roshi waiting for a new question](attachments/roshi.png)
+
 [github](https://github.com/chiubaca/roshi)
 
 ## CoasTTY
@@ -205,6 +207,20 @@ Not everything needs its own section. These are the tools I built because I need
 - **3DS tailnet** — a homebrew New 3DS set up as an SSH terminal on my tailnet. So I can check on things from the sofa.
 - **HKE360 speaker** — an old Allwinner H6 smart speaker now running Armbian and Home Assistant. The doorbell notifications are wired through MCP and still on the workbench.
 - **Amber Journal** — a hand-drawn design system prototype for the blog: rough-notation underlines, taped photos, doodles and handwritten list numbers. Still on a branch. One day.
+
+A few of the little ones, up close:
+
+![The One-Income Planner running on demo figures](attachments/one-income-planner.png)
+
+![ChatGPT Usage in the macOS menu bar](attachments/chatgpt-usage.png)
+
+![The Amber Journal prototype styling this very post](attachments/amber-journal.png)
+
+The garden reconstruction and a still from the renovation montage:
+
+![The garden reconstruction, looking towards the greenhouse](attachments/garden.jpg)
+
+![A still from the renovation montage](attachments/renovation.jpg)
 
 ## What I learned
 
