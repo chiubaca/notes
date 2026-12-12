@@ -1,22 +1,24 @@
 ---
 title: Everything I've built with AI this year
 publish_date: 2026-07-18
-last_updated: 2026-07-18
+last_updated: 2026-12-12
 description: Everything I've built with AI this year
 status: live
 tags:
 ---
-I already talked about my AI anxiety in [leaning-into-the-vibes](permanent-notes/leaning-into-the-vibes.md), but despite all these mixed feelings i've double down on using AI at work and on side projects. It's been game-changing, addictive and mind-blowing.
+I already talked about my AI anxiety in [leaning-into-the-vibes](permanent-notes/leaning-into-the-vibes.md), but despite all these mixed feelings I've doubled down on using AI at work and on side projects. It's been game-changing, addictive and mind-blowing.
 
-My current AI setup is Ghosty, Herdr OpenCode powered by whatever latest kimi model is out.
+*This started as a half-year recap in July. I've kept adding to it as the year went on, so it now covers the whole of 2026.*
 
-Watching everything play our on X, its easy to feel like your falling behind and be overwhelmed with every new development. I've found some solace in just moving at my own pace and incrementally adopting new skills and MCPs as when i need them. I've not built anything mind-blowing like the demos you seen online, but i've been incredibly productive with building personal software _I_ need, and scratching that side project itch in between the chaos of parenting. 
+My current AI setup is Ghostty, herdr and OpenCode, powered by whatever latest model is out. I've added Claude Code to the rotation too, mostly so I can make it talk (more on that below).
 
-We're half-way through this year so I want to just take a look back at everything weird and wonderful things i've been able to build with AI.
+Watching everything play out on X, it's easy to feel like you're falling behind and be overwhelmed with every new development. I've found some solace in just moving at my own pace and incrementally adopting new skills and MCPs as and when I need them. I've not built anything mind-blowing like the demos you see online, but I've been incredibly productive with building personal software _I_ need, and scratching that side project itch in between the chaos of parenting.
+
+We're at the end of the year now, so I want to take a look back at all the weird and wonderful things I've been able to build with AI.
 
 ## Chonk Poker
 
-For jokes at work we started planning our tickets with using the [chonk scale](https://duckduckgo.com/?q=chonk+scale&ia=images&iax=images) . We were doing it via google meet and counting to three. It wasnt sophisticated and we kept forgetting which chonk size was refered to what. So made a proper app for us to use during our refinment sessions that mapped the chonks to fibinacii sequence.
+For jokes at work we started planning our tickets with using the [chonk scale](https://duckduckgo.com/?q=chonk+scale&ia=images&iax=images) . We were doing it via google meet and counting to three. It wasn't sophisticated and we kept forgetting which chonk size was referred to what. So made a proper app for us to use during our refinement sessions that mapped the chonks to the fibonacci sequence.
 
 Built with xstate, tanstack start, cloudflare d1 /do / workers. This was my Opus 4.6 moment.
 
@@ -24,7 +26,7 @@ Built with xstate, tanstack start, cloudflare d1 /do / workers. This was my Opus
 
 [demo](https://chonk-poker.chiubaca.com/) | [github](https://github.com/chiubaca/chonk-poker)
 
-# Mecha Portfolio
+## Mecha Portfolio
 
 ![](attachments/mecha-screenshot.png)
 
@@ -35,37 +37,39 @@ Pretty silly project trying to get an LLM to create gundam wing with just three.
 
 ## Quick Peer Cam
 
-I needed a baby cam and I didnt want to download a dodgy app. I vibe coded one in pinch. Its uses WebRTC so its peer-to-peer connection between the broadcaster and viewers. One of the weirdest part of this was the LLM calls an undocumented TURN server by google that is completely open to use (`stun:stun.l.google.com:19302`).
+I needed a baby cam and I didn't want to download a dodgy app. I vibe coded one in a pinch. It uses WebRTC so it's a peer-to-peer connection between the broadcaster and viewers. One of the weirdest parts of this was the LLM calling an undocumented TURN server by Google that is completely open to use (`stun:stun.l.google.com:19302`).
 
 [demo](https://quick-peer-cam.chiubaca.workers.dev/) | [github](https://github.com/chiubaca/quick-peer-cam)
 
 
 ## Lets Play Big Two 
 
-For no real good reason, I decided to port my  Astro [big-two-app](https://github.com/chiubaca/big-two-app) and [big-two-utils](https://github.com/chiubaca/big-two-utils) into mono repo and rebuild it all again with tanstack-start and Cloudflare durable objects. I works exactly the same. I dont really know what I was trying to achieve with this. However one great thing about it all being in a mono repo now is that its going be much simplier to steer to AI to make some big sweeping refactors. I want to incorporate a rules configurations system and new AI single player.
+For no real good reason, I decided to port my Astro [big-two-app](https://github.com/chiubaca/big-two-app) and [big-two-utils](https://github.com/chiubaca/big-two-utils) into a mono repo and rebuild it all again with tanstack-start and Cloudflare durable objects. It works exactly the same. I don't really know what I was trying to achieve with this. However one great thing about it all being in a mono repo now is that it's going to be much simpler to steer AI to make some big sweeping refactors. I want to incorporate a rules configuration system and a new AI single player.
 
 [demo](https://big-two.chiubaca.com/) | [github](https://github.com/chiubaca/lets-play-big-two)
 
+That plan worked, and I'll come back to it later.
+
 ## Obsidian Plugins
 
-My Obsidian vault is tightly coupled to my personal blog [chiubaca.com](https://chiubaca.com). I had this idea for a [/memories](https://chiubaca.com/memories/) path where I would curate my absolute favourite pictures from terrabytes of photoes in onedrive. Leaning into exif data seemed like an elegant way to introduce a sidecar object for metadata. I vibed a new Obsidian plugin that let me tweak exif data inside my vault. I got a bit a carried away and also added map view for when photos have geolocation too.
+My Obsidian vault is tightly coupled to my personal blog [chiubaca.com](https://chiubaca.com). I had this idea for a [/memories](https://chiubaca.com/memories/) path where I would curate my absolute favourite pictures from terabytes of photos in OneDrive. Leaning into exif data seemed like an elegant way to introduce a sidecar object for metadata. I vibed a new Obsidian plugin that let me tweak exif data inside my vault. I got a bit carried away and also added a map view for when photos have geolocation too.
 
 [obsidian plugin](https://community.obsidian.md/plugins/exif-editor) | [github](https://github.com/chiubaca/obsidian-exif-editor)
 
-## Clawed Club & Tangent  Newsletter
+## Clawed Club & Tangent Newsletter
 
- I got very carried away with OpenClaw and Hermes. As a experiment I thought it would be interesting to see if I could grow an audience in two months using OpenClaw as a marketing assistance and newsletter curator. Spoiler alert, I failed miserably.
+I got very carried away with OpenClaw and Hermes. As an experiment I thought it would be interesting to see if I could grow an audience in two months using OpenClaw as a marketing assistant and newsletter curator. Spoiler alert, I failed miserably.
 
-i vibed both of these newsletter websites clawed.club was built with openclaw which was an openclaw centric website, with latest AI headlines written by OpenClaw but curated by myself. I simply give it a link and it would add it to newsletter with some copy. I eventually jumped ships from OpenClaw to Hermes and decided an OpenClaw centric website was not what I wanted to do. So I build Tangent which was going to be tech newsletter around stuff _i_ liked. 
+I vibed both of these newsletter websites. clawed.club was built with OpenClaw, which was an OpenClaw centric website, with latest AI headlines written by OpenClaw but curated by myself. I simply gave it a link and it would add it to the newsletter with some copy. I eventually jumped ships from OpenClaw to Hermes and decided an OpenClaw centric website was not what I wanted to do. So I built Tangent, which was going to be a tech newsletter around stuff _I_ liked.
 
-The big problem is, Nobody likes AI written content. So I've now binned both of these project. The foundations of Tangent is still there for me to pick up, but I will never write the content with AI.
+The big problem is, nobody likes AI written content. So I've now binned both of these projects. The foundations of Tangent are still there for me to pick up, but I will never write the content with AI.
  
-[clawed.club](https://clawed.club/) | [tangent](https://newsletter.chiubaca.com/) | [github](https://github.com/chiubaca/clawed-club)
+[clawed.club](https://clawed.club/) | [tangent](https://newsletter.chiubaca.com/)
 
 
 ## shibes.lol data migration 
 
-[shibes.lol](https://shibes.lol/) was built pre-ai. The homepage has a gallery that showed the 50 latest community shibas, but the database holds over 10,000 shiba images. For ages I wanted to build an infinite scroll to see "endless" shibas.  I used AI to build this for me with Tanstack infinite scroll, it worked perfectly, except I wasnt happy. I wanted pintrest style masonary infinite scrolling but this had a tough technical challenge to solve. an infinite scrolls load images faster than they can load so you either need a skelton or a blurred image, but this placeholder needs to know the dimensions of the image upfront. I used Claude to write a script to scan every image in cloudflare R2 and write this dimesion back to its image ref stored in D1. This mean when i was calling the image ref I had the dimensions in the same request which let me map placeholder image perfectly to real image.
+[shibes.lol](https://shibes.lol/) was built pre-AI. The homepage has a gallery that showed the 50 latest community shibas, but the database holds over 10,000 shiba images. For ages I wanted to build an infinite scroll to see "endless" shibas. I used AI to build this for me with Tanstack infinite scroll, it worked perfectly, except I wasn't happy. I wanted Pinterest style masonry infinite scrolling but this had a tough technical challenge to solve. An infinite scroll loads images faster than they can load so you either need a skeleton or a blurred image, but this placeholder needs to know the dimensions of the image upfront. I used Claude to write a script to scan every image in cloudflare R2 and write this dimension back to its image ref stored in D1. This meant when I was calling the image ref I had the dimensions in the same request which let me map the placeholder image perfectly to the real image.
 
 
 [website](https://shibes.lol/) | [github](https://github.com/chiubaca/shibes.lol)
@@ -73,17 +77,142 @@ The big problem is, Nobody likes AI written content. So I've now binned both of 
 
 ## Chiubaca Aura (vs code theme)
 
-Using Hermes. I got it to read every retrospective, and note in my Obsidian vault. This is over 8 years of content. I asked to explain what kind of person I am to me, then synthanise what colours these map too. I was quite profound.
+Using Hermes. I got it to read every retrospective and note in my Obsidian vault. This is over 8 years of content. I asked it to explain what kind of person I am to me, then synthesise what colours these map to. It was quite profound.
 
 ```
-- **Amber** — the warmth of a new dad writing poetry at 4am
-- **Midnight blue** — the late nights, the depth, the "tinker until 2am" energy
-- **Electric thread** — that curiosity that runs through everything you build
+- **Amber** — the warmth of a new dad writing poetry at 4am
+- **Midnight blue** — the late nights, the depth, the "tinker until 2am" energy
+- **Electric thread** — that curiosity that runs through everything you build
 ```
 
 
-I asked it to build a VS Code theme from this, and naturally, I love it. Its been by daily driver for most of this year.
+I asked it to build a VS Code theme from this, and naturally, I love it. It's been my daily driver for most of this year.
 
  [vscode marketplace](https://marketplace.visualstudio.com/items?itemName=chiubaca.chiubaca-aura ) | [github](https://github.com/chiubaca/chiubaca-aura)
 
+---
+
+## The second half of this year
+
+Things things didnt slow down after summer, the tools just kept getting better and built even more stuff...
+
+## Roshi
+
+I wanted to see if I could build my own general-purpose assistant. Not a wrapper around someone else's chat app, but my own thing, with my own conversations and my own tools.
+
+Roshi is a voice-and-text personal assistant running entirely on Cloudflare. Every conversation is a Durable Object with its own SQLite storage, the conversation list lives in D1, and the model is Workers AI with tool calling. It can search the web, use a browser, and keep multiple threads going. It listens and talks back too, which is still the part that feels like magic.
+
+It isn't trying to be a product. It's my assistant. But building it taught me more about agent state, tool boundaries and testing than anything else I've made this year.
+
+[github](https://github.com/chiubaca/roshi)
+
+## CoasTTY
+
+CoasTTY is the [poolsuite.net](https://poolsuite.net/) clone I've wanted to make for years, except it runs in the terminal.
+
+It's a fake desktop environment called WAVE OS. There's a radio app (COAST.FM), a text editor, an image viewer, a webcam app that turns you into ASCII, and a small 3D demo. The radio plays curated lofi and chill stations from Audius, and it has three visualisers: a 2D spectrum, some sculpted 3D prisms, and a blob I called the Nacre orb that deforms to the music.
+
+It's built with OpenTUI and Effect.ts, which was half the point of the exercise. I wanted to learn Effect properly, and building a fake operating system with typed effects, layers and atoms was a much better teacher than another todo app. It ships as a single binary for macOS and Linux with an install script, so you can boot it up and pretend you're working.
+
+![CoasTTY running in the terminal with the COAST.FM player and Nacre visualiser](attachments/coastty.png)
+
+[github](https://github.com/chiubaca/coastty)
+
+## Gunfishers
+
+A browser game about fishing for gunfish. You get 15 minutes, a rod, and a growing arsenal of fish that are also firearms. Catch fish to reload, fight monsters, decide what gear is worth risking, and go again.
+
+It's built with Three.js, all the art is procedural or modelled by me, and it has a full day/night cycle, mobile controls and no external assets. I built two versions. The first was a first playable that proved the loop. The second rebuilt it around a proper world, with a top-down exploration and fishing mode, and a third-person combat mode. The whole thing exists because I wanted to see if I could make a game that felt like a game, not a tech demo.
+
+![Gunfishers at the fishery in Verdant Hollow](attachments/gunfishers.png)
+
+[github](https://github.com/chiubaca/gunfishing)
+
+## Teaching an agent to model: The Angler
+
+This might be the most fun I've had building anything this year.
+
+The Angler is the protagonist of Gunfishers: a chibi action-fishing boy with a cap, a vest and an unreasonable amount of equipment. I didn't model him by hand in the traditional sense. I built a pipeline of Blender Python scripts and review loops, then worked with an agent to iterate through four versions until the silhouette, palette and rig were right. The scripts build the mesh, paint the texture atlas, generate turnarounds, register the paint and check the export. I'd look at the renders, give notes, and go again.
+
+Blender Eevee, cel-shaded, about 3.2 heads tall, game-ready GLB. The part I'm happiest with is that it's consistent: the turnaround, the in-game viewer and the field guide all show the same character.
+
+![The Angler orthographic turnaround](attachments/angler-turnaround.png)
+
+![The Angler technique isolator](attachments/angler-game.png)
+
+I wrote up the whole process in the repo if you want to see how the sausage is made.
+
+[github](https://github.com/chiubaca/gunfishing/tree/master/assets/characters/angler-v4)
+
+## Let's Play Big Two, again
+
+I said I'd come back to Big Two, and I did.
+
+The web version is now a monorepo with a shared game engine, a TanStack Start frontend and Durable Objects for rooms. There's a Jev-powered single-player opponent running on Workers AI, spectator mode, room chat, and turn notifications. The deterministic fallback still plays a legal move when the model misbehaves, which is more often than I'd like.
+
+I also ported the whole thing to React Native with a 1:1 parity goal with the web. It's on the Play Store internal track, and I'm slowly convincing myself it's better on a phone. The native client is the future; the Android TWA is still there for now.
+
+![The Big Two Crew lobby](attachments/big-two.png)
+
+[demo](https://big-two.chiubaca.com/) | [github](https://github.com/chiubaca/lets-play-big-two)
+
+## The holographic business card
+
+[im.chiubaca.com](https://im.chiubaca.com) got a proper rebuild this winter. The old card was CSS trickery. The new one has a WebGPU foil renderer, spring physics tilt that follows your cursor or your phone's gyroscope, 2.5D parallax, thin-film iridescent phase effects, and a lot of work to keep it locked at 60fps on a phone.
+
+There's a hidden Card Studio behind `?studio` for tuning every layer, which is the kind of thing I build so I can avoid making decisions. It's the most over-engineered business card I own, and I love it.
+
+![The holographic card tilting and catching the light as the cursor moves](attachments/im-card-demo.gif)
+
+[im.chiubaca.com](https://im.chiubaca.com)
+
+## Mecha V2
+
+The mecha portfolio got a second life as VK-07, a pose viewer for a mobile suit. Hover over the model or the system map to scan a part, click or tap to lock it, drag to orbit, and press 1, 2 or 3 for different poses. Some systems have an exploded view. The whole thing is driven by a Blender export and a shared parts catalogue.
+
+It's the most "I made this for me" thing on the list, and the only project where I've cared about the lore of a parts manifest.
+
+![VK-07 in the pose viewer with the parts manifest open](attachments/mecha-v2.png)
+
+[mecha-v2.chiubaca.com](https://mecha-v2.chiubaca.com)
+
+## SUPER CHIUBACA 64
+
+I modelled an N64 in Blender and built a Mario 64-style face-stretch toy with it. You grab my face, pull it around, and it springs back. That's it. That's the project.
+
+It made me laugh, which is enough.
+
+![SUPER CHIUBACA 64 with my face stretched across the screen](attachments/n64.png)
+
+[n64.chiubaca.com](https://n64.chiubaca.com)
+
+## The useful little things
+
+Not everything needs its own section. These are the tools I built because I needed them, and they've quietly become part of my day.
+
+- **One-Income Planner** — a private, offline single-page app for our household budget. Move the levers, see the gap, and get a month-by-month projection. No build step, no server, no data leaving the browser.
+- **ChatGPT Usage** — a Raycast and Tinycast extension that shows my shared ChatGPT and Codex limits in the macOS menu bar. It's sat on a branch waiting for me to open the PR to the Raycast store.
+- **The notes MCP** — an [authenticated remote MCP server](https://github.com/chiubaca/chiubaca-monorepo/tree/main/apps/mcp.chiubaca.com) at mcp.chiubaca.com with OAuth via GitHub. It exposes `add_fleeting_note` and `add_attachment`, so an agent can write directly into my vault. This post wasn't written by it, but the next one might be.
+- **Agent skills** — a small repo of personal skills for my agents: one writes in my voice, one attaches images to notes. It's a nice way to package the boring parts of a workflow.
+- **YouTube Music Controller** — a Raycast extension to control YouTube Music in the browser, with a now-playing view and a menu bar player.
+- **Garmin Sync** — a small Python tool that backs up my Garmin Connect data to SQLite, with CSV/JSON/Parquet exports and GPX downloads. One day I'll do something interesting with all that data.
+- **Vox** — makes Claude Code talk back. A local Kokoro text-to-speech voice on Apple Silicon, a Stop hook for automatic speech, a Speak button on each reply, and a waveform drawn from the real audio. No API key, no network after the first model download.
+- **Systems Dashboard** — a zero-dependency health page for the home server: disk, memory, load, uptime, Tailscale and the media stack.
+- **Pingly** — an early MVP of a webhook-driven notification system that agents can drive, with ask and progress primitives. Mostly docs and a Worker for now.
+- **Garden reconstruction** — I modelled our garden in Blender from scans, plans and photos. Twenty-two trees, the patio, the greenhouse, the outbuilding, the lot. It's the most detailed 3D model I've ever made of a place I can actually stand in.
+- **Renovation montage** — FFmpeg and ImageMagick edit scripts, and a few cuts of the renovation footage. The three-minute "cozy" version is my favourite.
+- **Dans Maps** — a CSV-to-Google-Maps tool that drops pins from a spreadsheet and filters them by status. Built in an evening for a very specific spreadsheet.
+- **3DS tailnet** — a homebrew New 3DS set up as an SSH terminal on my tailnet. So I can check on things from the sofa.
+- **HKE360 speaker** — an old Allwinner H6 smart speaker now running Armbian and Home Assistant. The doorbell notifications are wired through MCP and still on the workbench.
+- **Amber Journal** — a hand-drawn design system prototype for the blog: rough-notation underlines, taped photos, doodles and handwritten list numbers. Still on a branch. One day.
+
+## What I learned
+
+The one-shot demos are fun. The thing that actually lasts is smaller and less glamorous: deterministic tools with non-deterministic models on top. If the primitives are good, the agent can be sloppy and the result still works. If the primitives are bad, no prompt will save you.
+
+Architecture still matters. I keep coming back to this. The projects I enjoyed most this year are the ones where I spent the first few evenings drawing boundaries by hand, then let the model fill in the middle. The projects that went badly are the ones where I asked for everything at once and then spent a week untangling it.
+
+AI fatigue is real. I've had months where I loved it and months where I resented it. What helps is remembering that all of this is personal software. None of it is a startup. None of it needs to scale. It just needs to make my life a little better, and let me make something silly with the two hours I get after bedtime.
+
+That's the whole year. I'm curious what next year looks like.
 
