@@ -174,7 +174,7 @@ The mecha portfolio got a second life as VK-07, a pose viewer for a mobile suit.
 
 It's the most "I made this for me" thing on the list, and the only project where I've cared about the lore of a parts manifest.
 
-![VK-07 in the pose viewer with the parts manifest open](attachments/mecha-v2.png)
+![VK-07 orbiting in the pose viewer with the parts manifest open](attachments/mecha-v2-demo.gif)
 
 [mecha-v2.chiubaca.com](https://mecha-v2.chiubaca.com)
 
@@ -184,7 +184,7 @@ I modelled an N64 in Blender and built a Mario 64-style face-stretch toy with it
 
 It made me laugh, which is enough.
 
-![SUPER CHIUBACA 64 with my face stretched across the screen](attachments/n64.png)
+![SUPER CHIUBACA 64 with my face stretched around the screen](attachments/n64-demo.gif)
 
 [n64.chiubaca.com](https://n64.chiubaca.com)
 
