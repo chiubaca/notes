@@ -212,9 +212,19 @@ A few of the little ones, up close:
 
 ![The Amber Journal prototype styling this very post](attachments/amber-journal.png)
 
-The garden reconstruction and a still from the renovation montage:
+The garden reconstruction, from the plan to the finished scene:
 
-![The garden reconstruction, looking towards the greenhouse](attachments/garden.jpg)
+![The finished garden reconstruction, seen from above](attachments/garden-reconstructed.jpg)
+
+![The reconstruction aligned against the traced garden plan](attachments/garden-map-alignment.jpg)
+
+![The steps and banks, with the ground profile modelled from the photos](attachments/garden-steps-banks.jpg)
+
+![The patio wall, railing and brick detail](attachments/garden-patio-wall.jpg)
+
+![Looking down the garden towards the greenhouse](attachments/garden.jpg)
+
+And a still from the renovation montage:
 
 ![A still from the renovation montage](attachments/renovation.jpg)
 
