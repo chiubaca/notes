@@ -212,6 +212,12 @@ A few of the little ones, up close:
 
 ![The Amber Journal prototype styling this very post](attachments/amber-journal.png)
 
+A couple of my favourite bits of whimsy on the blog:
+
+![The Memories scrapbook, with photos taped into the page](attachments/blog-memories.jpg)
+
+![The handwritten sign-off and stamped last-updated badge](attachments/blog-signoff.png)
+
 The garden reconstruction, from the plan to the finished scene:
 
 ![The finished garden reconstruction, seen from above](attachments/garden-reconstructed.jpg)
