@@ -48,6 +48,26 @@ Some folks think that management looks like a steel fortress of preparedness and
 
 Let's say something is going wrong. Are you more likely to unpack what's happening with a manager who is always put together, or a manager who owns their mistakes? The truth is, your team needs to know you're human. You can't fix problems if you don't know about them, and no one will tell you about them unless you make space for them.
 
+### p.43 — Happiness and Drive
+
+**Losada Coefficient**
+
+High performance / Low performance
+
+Amt of positive interactions: 0.2, 0.5, 1, 2, 3, 5, 7, 9, 11, 13
+
+Figure 2: Curve showing the Losada coefficient — how the amount of positive interactions can affect performance, according to the hypothesis.
+
+The ratio may differ depending on the group or individual, but it's worth keeping in mind with our teams.
+
+The concept of the Losada Coefficient in Figure 2 is heavily debated³, but the concept is an intriguing one: that to be truly rational, creative, and thoughtful, we have to be mindful to resist our instincts to seek out and remember the negative. As Shawn Achor says in The Happiness Advantage: "Students who were told to think about the happiest day of their lives right before taking a standardized math test outperformed their peers. And people who expressed more positive emotions while negotiating business deals did so more efficiently and successfully than those who were more neutral or negative."
+
+One more time for the people in the back: You need to actively create a good culture and team morale; it's part of your job!
+
+This means diving in when there's trouble and asking questions so that you can understand an individual's perspective. A section on soliciting feedback is included in the Giving Feedback chapter. Feedback, as well as trust and understanding each other's values, is connected to the happiness of the team.
+
+³ This wikipedia article runs down the critical feedback to the Losada Coefficient: https://en.wikipedia.org/wiki/Critical_positivity_ratio
+
 ### p.46
 
 refers to a study that showed that London cab drivers had a larger hippocampus (the part of the brain that's devoted to spatial memory) due to the complexity of London's streets. Achor writes:
