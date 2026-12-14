@@ -188,6 +188,77 @@ It made me laugh, which is enough.
 
 [n64.chiubaca.com](https://n64.chiubaca.com)
 
+## Hacking the HK360: from speaker to Home Assistant
+
+- HKE360 IV smart speaker — Allwinner H6, 1GB RAM, a tiny Linux-capable box hiding inside a speaker
+- Goal: jailbreak it and turn it into an always-on Home Assistant server instead of e-waste
+- Took about 24 focused hours over six days (14–20 Oct) — 6 sessions, 121 prompts, 1,343 assistant replies
+- Timeline:
+  - 14–15 Oct: rooting/exploit research, closed-case boot diagnostics
+  - 15–16 Oct: built a custom Armbian image on the Mac, flashed microSD, first boot from SD
+  - 17 Oct: Debian 13 + Docker + Compose + official Home Assistant Container (2026.10.2, pinned by digest); Tailscale; HA onboarding
+  - 18 Oct: wrote the rootfs to internal eMMC, boot payload replacement, recovered from a failed boot
+  - 19 Oct: moved Linux + HA fully to internal eMMC, SD out; renamed host + Tailscale node to `home-assistant`; Octopus Energy installed
+  - 20 Oct: HA MCP/OAuth over HTTPS and doorbell alerts — the bits still on the workbench
+- What works: boots from internal eMMC with no SD; HA reachable on LAN and over Tailscale
+- Known limitation: warm reboot recovery is still unreliable — no auto-reboot, SD stays out
+- OpenCode runs on the box itself as a systemd service, reachable over Tailscale — an agent living inside the HA server
+- Tailscale installed natively, tailnet only; no Funnel, no port forwarding
+- Current HA: 24 integration domains (42 entries), 27 devices, 646 entities
+- Integrations:
+  - Octopus Energy (custom component) — electricity + gas usage, rates, costs
+  - Hive — heating
+  - Reolink ×4 — front door, hub, backyard, driveway
+  - Roborock — vacuum
+  - Electricity Maps — grid carbon intensity
+  - Energy dashboard — Octopus + Electricity Maps + 8 template sensors + 8 statistics helpers (daily targets, vs target, gas cost/rate, overnight gas estimate, 24h upstairs/downstairs averages, 7-day averages)
+  - Sonos, Samsung Smart TV, Google Cast, DLNA renderer + DLNA server from the Ubuntu box, go2rtc
+  - Wyoming faster-whisper + Piper TTS, Google Translate TTS, Assist pipeline
+  - Mobile App (phone), Sky router via UPnP/IGD
+  - MCP Server — HA exposed to LLMs
+  - Met.no weather, Sun, Radio Browser, Shopping list, Backup, Analytics
+- Dashboards: Electricity, Gas/Heating, Energy comfort, Map
+- Doorbell chime runs on the Ubuntu box; HA backup pull and the EV split poller live there too
+- Still on the workbench: HA MCP over proper HTTPS, doorbell low-battery/offline alerts
+
+## The old Ubuntu laptop: media server + vibe-coding station
+
+- The machine: old AMD Ryzen 5 2500U laptop, 8 threads, 6GB RAM, 233GB disk (91% full), Ubuntu 26.04.1 LTS
+- Treated as a headless server: lid power/brightness tweaks + crash auto-restart script
+- Media server:
+  - Jellyfin
+  - Sonarr + Radarr + Prowlarr + qBittorrent — full *arr pipeline
+  - Prowlarr user-agent proxy for indexers that block default UAs
+  - Shelfmark — book search/requests, wired to Prowlarr + qBittorrent
+  - Calibre-Web Automated (Docker) — ebook library, OPDS, Kobo/KOReader sync
+  - Rygel DLNA server — exposes the library to the TV/HA
+  - Tailscale Serve publishes all of it tailnet-only: Jellyfin, Sonarr, Radarr, Prowlarr, qBittorrent, Shelfmark, Calibre-Web, Glances, Systems Dashboard, OpenCode
+  - No router port forwarding; everything private to the tailnet
+- Home Assistant helper:
+  - doorbell chime server for the Reolink doorbell
+  - ApexCharts card host for the HA energy/gas dashboards
+  - EV vs household electricity split poller publishing to HA
+  - HA backup pull to OneDrive
+  - HA metrics push
+- Monitoring:
+  - Systems Health Dashboard — web + native Android app + Glance home-screen widget
+  - "Fix" button on the dashboard spawns an OpenCode repair session with a snapshot of the failing services
+  - Glances for host vitals
+  - memory watchdog alerts and starts an OpenCode diagnostic session if RAM runs out
+  - ChatGPT + OpenCode Go quota meters on the dashboard
+- Vibe-coding station:
+  - OpenCode server (systemd user service, port 49374), always on, reachable from the Mac and phone over Tailscale
+  - Telegram bot plugin — message the machine to start/continue sessions
+  - MCP servers: baku (Blender), browse, chiubaca (notes), cloudflare, homeassistant
+  - Rex server on the tailnet + Tagalong listener for the monorepo
+  - Headless Chrome + browse — browser automation and screenshots
+  - Baku — agent-first control of a warm Blender 5.3 daemon; Blender 4.5 + Python/uv alongside — agents model, rig, render headlessly
+  - Claude Code + OpenCode Rune also installed
+  - Dev servers exposed over the tailnet: GunFishing64 Vite on 5191, blog/monorepo previews on 8444/8445/5174/5180
+  - DeepSeek review swarms on GunFishing64 — character rig, island world, buildings
+- The pitch: Mac is the client, the old laptop is the always-on worker; close the lid and agents keep running
+- Reality check: 6GB RAM is the bottleneck — hence the watchdog, 91% disk, and the laptop power tweaks
+
 ## The useful little things
 
 Not everything needs its own section. These are the tools I built because I needed them, and they've quietly become part of my day.
@@ -205,7 +276,6 @@ Not everything needs its own section. These are the tools I built because I need
 - **Renovation montage** — FFmpeg and ImageMagick edit scripts, and a few cuts of the renovation footage. The three-minute "cozy" version is my favourite.
 - **Dans Maps** — a CSV-to-Google-Maps tool that drops pins from a spreadsheet and filters them by status. Built in an evening for a very specific spreadsheet.
 - **3DS tailnet** — a homebrew New 3DS set up as an SSH terminal on my tailnet. So I can check on things from the sofa.
-- **HKE360 speaker** — an old Allwinner H6 smart speaker now running Armbian and Home Assistant. The doorbell notifications are wired through MCP and still on the workbench.
 - **Amber Journal** — a hand-drawn design system prototype for the blog: rough-notation underlines, taped photos, doodles and handwritten list numbers. Still on a branch. One day.
 
 A few of the little ones, up close:
