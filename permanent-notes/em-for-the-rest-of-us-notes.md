@@ -1,7 +1,7 @@
 ---
 title: EM for the rest of us notes
 publish_date: 2026-12-10
-last_updated: 2026-12-10
+last_updated: 2026-12-14
 description: Notes from Engineering Management for the Rest of Us by Sarah Drasner
 status: draft
 tags:
@@ -47,3 +47,15 @@ It's hard to model vulnerability, because we think it makes us weak. In truth, i
 Some folks think that management looks like a steel fortress of preparedness and authority. I'm not so sure about that.
 
 Let's say something is going wrong. Are you more likely to unpack what's happening with a manager who is always put together, or a manager who owns their mistakes? The truth is, your team needs to know you're human. You can't fix problems if you don't know about them, and no one will tell you about them unless you make space for them.
+
+### p.46
+
+refers to a study that showed that London cab drivers had a larger hippocampus (the part of the brain that's devoted to spatial memory) due to the complexity of London's streets. Achor writes:
+
+"Who cares? While a larger hippocampus may not seem exciting to you, it forced scientists to confront the 'myth' of neuroplasticity, that brain change is possible depending on how you live your life.... The answer is obvious and inescapable. Brain change, once thought impossible, is now a well-known fact, one that is supported by some of the most rigorous and cutting-edge research in neuroscience."
+
+These London cab drivers didn't have a passion for driving, or a particular passion for roads and spatial awareness. Their capabilities grew in response to the task.
+
+Your team can grow to address challenges. they are not fixed. As their manager, it's important to
+
+> remind yourself of this when the going gets tough. Believe in your team. As you set higher goals, let them know that you believe they are more than capable of accomplishing them.
