@@ -288,6 +288,24 @@ A couple of my favourite bits of whimsy on the blog:
 
 ![The handwritten sign-off and stamped last-updated badge](attachments/blog-signoff.png)
 
+And the Notebook theme, which is where the whimsy really shows:
+
+![The Notebook theme on a note](attachments/blog-notepad-hero.png)
+
+![The notebook label on the fleeting notes page](attachments/blog-notepad-notes.png)
+
+![The handwritten sign-off and stamped badge in the Notebook theme](attachments/blog-notepad-signoff.png)
+
+![The Memories scrapbook in the Notebook theme](attachments/blog-notepad-memories.jpg)
+
+The doodles draw themselves in when the page loads:
+
+![Doodles drawing in around the note title](attachments/blog-notepad-doodles.gif)
+
+Hovering the nav or a tag redraws the underline and sparkle:
+
+![Nav underline and tag sparkle drawing on hover](attachments/blog-notepad-hover.gif)
+
 The garden reconstruction, from the plan to the finished scene:
 
 ![The finished garden reconstruction, seen from above](attachments/garden-reconstructed.jpg)
