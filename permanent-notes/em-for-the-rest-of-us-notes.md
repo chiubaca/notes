@@ -68,6 +68,21 @@ This means diving in when there's trouble and asking questions so that you can u
 
 ³ This wikipedia article runs down the critical feedback to the Losada Coefficient: https://en.wikipedia.org/wiki/Critical_positivity_ratio
 
+### Happiness and Drive — following p.43
+
+[…] balances, a negative can stick with us more strongly than a positive can. In a management role, it's important to recognize that tendency toward the negative.
+
+As a manager, you will sometimes need to address negative views on a team, even if you don't share them. If at all times, the consequences of voicing a negative view make them out to be something dire — "You're fired!" or "The system is broken." — people won't speak up. What are the real consequences? If no one else […] voice them, no one will know about what's at stake. […]
+
+[…]ave extremely volatile
+[…] a bad loop, you may
+[…] meet with them 1:1
+[…]ns should remain as
+[…] times where meeting
+[…]d everyone needs
+[…] frequently and not as
+[…]s where things feel
+
 ### p.46
 
 refers to a study that showed that London cab drivers had a larger hippocampus (the part of the brain that's devoted to spatial memory) due to the complexity of London's streets. Achor writes:
