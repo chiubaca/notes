@@ -124,9 +124,15 @@ It's built with OpenTUI and Effect.ts, which was half the point of the exercise.
 
 *It's since become **Gun Fishing 64** (repo: `GunFishing64`) — a late-90s-style low-poly angler on Hookfin Isle, with a detachable rod and a fish gun called Pewppy.*
 
-A browser game about fishing for gunfish. You get 15 minutes, a rod, and a growing arsenal of fish that are also firearms. Catch fish to reload, fight monsters, decide what gear is worth risking, and go again.
+I've now reinvented this game at least three times this year. Four if you count the April evening experiment — a cute 3D fishing game with fish-gun turrets that never went anywhere but planted the idea.
 
-It's built with Three.js, all the art is procedural or modelled by me, and it has a full day/night cycle, mobile controls and no external assets. I built two versions. The first was a first playable that proved the loop. The second rebuilt it around a proper world, with a top-down exploration and fishing mode, and a third-person combat mode. The whole thing exists because I wanted to see if I could make a game that felt like a game, not a tech demo.
+The first proper version was **Gunfishers** in September: a browser survival game about fishing for gunfish. You get 15 minutes, a rod, and a growing arsenal of fish that are also firearms. Catch fish to reload, fight monsters, decide what gear is worth risking, and go again. Built with Three.js, procedural art, a full day/night cycle and no external assets. It was a first playable that proved the loop.
+
+The second was **Verdant Hollow** in October. Same loop, rebuilt around a proper world: a top-down exploration and fishing mode, a third-person combat mode, landmarks, supply caches, waves of monsters and autonomous gunfish defenders. A bigger sandbox, with mobile controls and waves that didn't stop just because you switched cameras.
+
+The third is **Gun Fishing 64**, which is what it is now. I went back to the character: a late-90s-style low-poly angler exploring Hookfin Isle with a detachable rod and a fish gun called Pewppy. Still Three.js, but now built around a Blender character pipeline — a 2,078-triangle cartridge-edition model, 18 joints, 24fps Idle/Walk/Run loops and a shared 256×128 texture atlas — with an animation viewer, an island to wander and eight golden fish to find.
+
+The whole thing exists because I wanted to see if I could make a game that felt like a game, not a tech demo. Three reinventions later I'm still not sure it's a game, but I'm having fun finding out.
 
 ![Hookfin Isle, the Gun Fishing 64 overworld](attachments/gunfishing64-hookfin-isle.jpg)
 
