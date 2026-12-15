@@ -120,13 +120,19 @@ It's built with OpenTUI and Effect.ts, which was half the point of the exercise.
 
 [github](https://github.com/chiubaca/coastty)
 
-## Gunfishers
+## Gunfishing → Gun Fishing 64
+
+*It's since become **Gun Fishing 64** (repo: `GunFishing64`) — a late-90s-style low-poly angler on Hookfin Isle, with a detachable rod and a fish gun called Pewppy.*
 
 A browser game about fishing for gunfish. You get 15 minutes, a rod, and a growing arsenal of fish that are also firearms. Catch fish to reload, fight monsters, decide what gear is worth risking, and go again.
 
 It's built with Three.js, all the art is procedural or modelled by me, and it has a full day/night cycle, mobile controls and no external assets. I built two versions. The first was a first playable that proved the loop. The second rebuilt it around a proper world, with a top-down exploration and fishing mode, and a third-person combat mode. The whole thing exists because I wanted to see if I could make a game that felt like a game, not a tech demo.
 
-![Gunfishers at the fishery in Verdant Hollow](attachments/gunfishers.png)
+![Hookfin Isle, the Gun Fishing 64 overworld](attachments/gunfishing64-hookfin-isle.jpg)
+
+![The Gun Fishing 64 angler with his rod](attachments/gunfishing64-hero.png)
+
+![Running through Hookfin Isle with Pewppy](attachments/gunfishing64-runshoot.gif)
 
 [github](https://github.com/chiubaca/gunfishing)
 
@@ -141,6 +147,12 @@ Blender Eevee, cel-shaded, about 3.2 heads tall, game-ready GLB. The part I'm ha
 ![The Angler orthographic turnaround](attachments/angler-turnaround.png)
 
 ![The Angler technique isolator](attachments/angler-game.png)
+
+The latest Gun Fishing 64 character sheets:
+
+![Gun Fishing 64 character turnaround](attachments/gunfishing64-turnaround.png)
+
+![Gun Fishing 64 character lineup, belt and palette](attachments/gunfishing64-lineup.png)
 
 I wrote up the whole process in the repo if you want to see how the sausage is made.
 
