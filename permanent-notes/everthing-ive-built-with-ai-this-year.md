@@ -140,6 +140,12 @@ The whole thing exists because I wanted to see if I could make a game that felt 
 
 ![Running through Hookfin Isle with Pewppy](attachments/gunfishing64-runshoot.gif)
 
+The latest build also has a CRT mode with a live fine-tune panel — character and island CRT, ink, contrast and colour, plus toggles for landmarks, trees, fish and the painted sea:
+
+![Hookfin Isle with the CRT fine-tune panel](attachments/gunfishing64-crt-world.png)
+
+![The angler model with the CRT treatment, side by side with the clean render](attachments/gunfishing64-crt-models.png)
+
 [github](https://github.com/chiubaca/gunfishing)
 
 ## Teaching an agent to model: The Angler
