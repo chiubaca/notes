@@ -22,7 +22,7 @@ That's the whole idea: a fleeting conversation in the same moment, not a chat wi
 
 - The island doesn't connect on page load. It waits until you scroll into the article body, so people who bounce off the cover don't count as readers.
 - Presence only renders if someone else is in the same post's room. The sticky trigger shows up to three hand-sketched dots in each reader's colour and a label like "Quiet Heron is reading too".
-- Clicking the trigger swaps it for a rough hand-drawn inline composer. Press Enter and your words are broadcast to everyone currently on that post.
+- Clicking the trigger morphs the same hand-drawn shell into an inline composer. Press Enter and your words are broadcast to everyone currently on that post.
 - Notes float upward with a little sway and rotation, in your assigned ink tone (yours uses the page accent). The lifetime scales with the text length, roughly 8 to 13 seconds, and then the note is removed from the DOM. Reduced-motion users get a simple fade instead of the drift.
 - Messages are capped at 240 characters, validated, and never stored anywhere. Leave the page or refresh and the conversation is gone.
 
