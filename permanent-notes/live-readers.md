@@ -1,7 +1,7 @@
 ---
 title: Live readers, fleeting notes
 publish_date: 2026-12-15
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 description: How I added live reader presence and disappearing cloud notes to my blog with Astro, Preact, Effect TS, Alchemy and Cloudflare Durable Objects
 status: draft
 tags:
@@ -62,6 +62,24 @@ The island never renders the trigger until another reader is present, so reading
 ![Scrolling into the article makes the presence trigger appear, then clicking opens the inline composer](attachments/live-readers-presence.gif)
 
 ![Two readers' notes and a reply float up the page in different colours before dissolving](attachments/live-readers-notes.gif)
+
+## Chalkboard and mobile views
+
+The presence whisper and floating notes use the same semantic tokens in Chalkboard mode, with lighter ink tones for the clouds and reader dots:
+
+![Presence trigger in Chalkboard mode](attachments/live-readers-presence-dark.jpg)
+
+![Floating notes in Chalkboard mode](attachments/live-readers-notes-dark.jpg)
+
+On mobile, the hand-drawn shell spans the bottom of the viewport and notes stack above it without breaking out of the screen, in both Notebook and Chalkboard modes:
+
+![Presence trigger on mobile in Notebook mode](attachments/live-readers-presence-mobile.jpg)
+
+![Mobile floating note in Notebook mode](attachments/live-readers-notes-mobile.jpg)
+
+![Presence trigger on mobile in Chalkboard mode](attachments/live-readers-presence-mobile-dark.jpg)
+
+![Mobile floating note in Chalkboard mode](attachments/live-readers-notes-mobile-dark.jpg)
 
 ## Developing and reviewing
 
