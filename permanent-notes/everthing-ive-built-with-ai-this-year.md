@@ -5,6 +5,8 @@ last_updated: 2026-12-12
 description: Everything I've built with AI this year
 status: live
 tags:
+  - ai
+  - journal
 ---
 I already talked about my AI anxiety in [leaning-into-the-vibes](permanent-notes/leaning-into-the-vibes.md), but despite all these mixed feelings I've doubled down on using AI at work and on side projects. It's been game-changing, addictive and mind-blowing.
 
