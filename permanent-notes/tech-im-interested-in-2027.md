@@ -1,7 +1,7 @@
 ---
 title: Tech I'm Interested in 2027
-publish_date: 2026-01-02
-last_updated: 2026-01-02
+publish_date: 2026-12-30
+last_updated: 2026-12-30
 description: Technologies that I want to explore deeper in 2027
 status: live
 tags:
