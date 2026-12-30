@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "retrospectives/2026/12.md",
+                "file": "permanent-notes/tech-im-interested-in-2027.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "12"
+              "title": "tech-im-interested-in-2027"
             }
           }
         ]
@@ -166,12 +169,19 @@
   },
   "active": "9d93adb83825dc74",
   "lastOpenFiles": [
+    "permanent-notes/tech-im-interested-in-2025.md",
+    "permanent-notes/tech-im-interested-in-2027.md",
+    "permanent-notes/tech-im-interested-in-2026.md",
+    "retrospectives/2026/eoy.md",
+    "permanent-notes/no-regrets.md",
+    "garmin/2026-12-29.md",
+    "retrospectives/2025/eoy.md",
+    "retrospectives/2026/12.md",
     "fleeting-notes/2026-12-29.md",
     "garmin/2026-12-22.md",
     "garmin/2026-12-23.md",
     "garmin/2026-12-24.md",
     "retrospectives/2026/11.md",
-    "retrospectives/2026/12.md",
     "garmin/2026-12-25.md",
     "garmin/2026-12-26.md",
     "permanent-notes/everthing-ive-built-with-ai-this-year.md",
@@ -195,13 +205,6 @@
     "permanent-notes/em-for-the-rest-of-us-notes.md",
     "permanent-notes/game-dev-vocabulary.md",
     "garmin/2026-12-15.md",
-    "permanent-notes/effect-ts.md",
-    "permanent-notes/live-readers.md",
-    "garmin/2026-12-16.md",
-    "garmin/2026-12-17.md",
-    "fleeting-notes/2026-12-17.md",
-    "permanent-notes/what-120-notes-say-about-me.md",
-    "permanent-notes/what-my-notes-say-about-me-part-2.md",
     "scripts/note-frontmatter-validation.js",
     "scripts/validate-frontmatter.mjs",
     "scripts",
